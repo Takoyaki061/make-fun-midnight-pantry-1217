@@ -4,13 +4,13 @@ import os
 
 ENTRY = """MIDNIGHT CHILI-CRISP TUNA RICE (serves 1, 8 minutes)
 
-You need: 200 g cooked rice (leftover or pouch), 1 small can tuna
-(120 g, drained), 2 tbsp chili crisp, 1 tbsp soy sauce, 1 tsp rice
-vinegar, 1/2 tsp sugar, 60 g frozen peas, 1 egg, pinch of salt.
+You need: 200 g cooked rice (leftover/pouch), 1 small can tuna
+(120 g, drained), 2 tbsp chili crisp, 1 tbsp soy, 1 tsp rice
+vinegar, 1/2 tsp sugar, 60 g frozen peas, 1 egg, salt.
 
-1. Stir soy, vinegar and sugar in a mug; set aside.
-2. Heat 1 tbsp chili crisp in a nonstick pan on medium-high. Add rice,
-   press it flat, and leave it alone 2 minutes until the bottom crisps.
+1. Stir soy, vinegar and sugar in a mug.
+2. Heat 1 tbsp chili crisp in a nonstick pan, medium-high. Add rice,
+   press flat, leave alone 2 minutes until the bottom crisps.
 3. Scatter peas over the rice, cover 1 minute to steam them bright.
 4. Flake tuna on top, pour the mug sauce around the edge, toss once.
 5. Push everything to one side; crack the egg into the gap with the

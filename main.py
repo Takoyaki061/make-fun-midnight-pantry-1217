@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = """MIDNIGHT CHILI-CRISP TUNA RICE (serves 1, 8 minutes)
+ENTRY = """MIDNIGHT CHILI-CRISP TUNA RICE (1 serving, 8 min)
 
 You need: 200 g cooked rice (leftover/pouch), 1 small can tuna
 (120 g, drained), 2 tbsp chili crisp, 1 tbsp soy, 1 tsp rice
